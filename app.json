@@ -1,0 +1,39 @@
+
+
+{
+
+  "expo": {
+
+    "name": "LE CRI DU CŒUR",
+
+    "slug": "le-cri-du-coeur",
+
+    "version": "1.0.0",
+
+    "orientation": "portrait",
+
+    "userInterfaceStyle": "light",
+
+    "splash": {
+
+      "backgroundColor": "#FFFDF8"
+
+    },
+
+    "ios": {
+
+      "supportsTablet": true,
+
+      "bundleIdentifier": "fr.lecriducoeur.app"
+
+    },
+
+    "android": {
+
+      "package": "fr.lecriducoeur.app"
+
+    }
+
+  }
+
+}
